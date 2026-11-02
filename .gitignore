@@ -30,4 +30,12 @@ Thumbs.db
 *.zip
 
 # Local processed data
-data/processed/
+data/processed/models/performance_ensemble.pkl models/performance_rf.pkl models/performance_xgb.pkl
+
+# Trained model files (keep locally, do not push to GitHub)
+models/*.pkl
+data/processed/models/*.pkl
+
+# Local trained models
+/models/*.pkl
+/data/processed/models/*.pkl

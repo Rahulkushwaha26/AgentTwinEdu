@@ -2,10 +2,9 @@ pandas
 numpy
 scikit-learn
 xgboost
-joblib
 shap
 lime
+joblib
 fastapi
 uvicorn
 streamlit
-matplotlib
