@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+numeric__Engagement_Score > 67.27,0.15347436144692192
+7.99 < numeric__SGPA <= 8.26,0.10034426962683285
+8.16 < numeric__CGPA <= 8.43,0.07091589106705105
+72.50 < numeric__Attendance_Pct <= 76.47,-0.057368793224887596
+categorical__Gender_Other <= 0.00,0.056976403560252846
+75.81 < numeric__Assignment_Submission_Pct <= 81.46,0.04990750432591011
+categorical__Income_Level_High <= 0.00,0.03271885889475746
+numeric__Learning_Activity > 156.25,-0.029647723395763343
+categorical__Income_Level_Low > 0.00,0.027174809972578817
+2.00 < numeric__Current_Backlogs <= 3.00,-0.025986533457224154

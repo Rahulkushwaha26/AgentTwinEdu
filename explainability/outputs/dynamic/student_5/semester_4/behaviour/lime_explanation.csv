@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Video_Watch_Pct > 0.59,-0.07984321016560327
+num__Attendance_Pct > 0.64,-0.07641989751611286
+num__Quiz_Attempts > 0.42,-0.06143115145570179
+num__Assignment_Submission_Pct > 0.54,-0.052437420688979434
+num__Avg_Session_Min <= -0.84,0.04334959144890874
+-0.92 < num__LMS_Logins <= -0.07,0.04172664472789942
+cat__Gender_Other <= 0.00,-0.021617845452321365
+num__Weekly_Study_Hours > 0.45,-0.01926979080524921
+num__Communication_Score > 0.84,-0.011888857014136799
+num__Coding_Score > 0.93,0.010068245537867336

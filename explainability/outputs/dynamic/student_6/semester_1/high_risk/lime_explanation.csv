@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Attendance_Pct <= -0.62,-0.04937002684974088
+num__Failed_Subjects <= -0.16,0.03944589666474225
+-0.92 < num__Current_Backlogs <= -0.31,0.01924611089320158
+-0.81 < num__Total_Backlog_Burden <= -0.22,0.018237324367589947
+num__SGPA <= -0.68,-0.010585925609897295
+-0.82 < num__CGPA <= 0.05,-0.006576521070583596
+-0.95 < num__Lab_Marks <= 0.19,0.006321211107441653
+cat__Gender_Other <= 0.00,-0.005709749288781758
+-0.69 < num__Assignment_Submission_Pct <= -0.18,-0.005695288879445511
+-0.74 < num__Academic_Average <= 0.02,-0.005580151513686717

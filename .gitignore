@@ -39,3 +39,4 @@ data/processed/models/*.pkl
 # Local trained models
 /models/*.pkl
 /data/processed/models/*.pkl
+models/*.joblib

@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+numeric__Engagement_Score > 67.27,0.1539757279177172
+7.73 < numeric__SGPA <= 7.99,-0.08456641467875313
+categorical__Gender_Other <= 0.00,0.055103986205420244
+72.50 < numeric__Attendance_Pct <= 76.47,-0.05380243326676189
+7.71 < numeric__CGPA <= 8.16,-0.04356849254282662
+categorical__Income_Level_High <= 0.00,0.031866773974171925
+71.79 < numeric__Assignment_Submission_Pct <= 75.81,-0.029858096889681118
+categorical__Income_Level_Low > 0.00,0.028544047182059693
+numeric__Semester > 3.00,0.02509345331553683
+66.22 < numeric__Avg_Session_Min <= 81.54,0.021634648918470962

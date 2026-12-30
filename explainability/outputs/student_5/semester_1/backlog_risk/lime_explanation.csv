@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Failed_Subjects <= -0.16,0.0747618927813523
+num__CGPA <= -0.82,-0.05450874970235803
+-0.13 < num__Attendance_Pct <= 0.64,0.04244297633819874
+-0.81 < num__Total_Backlog_Burden <= -0.22,0.0296187793994252
+num__SGPA > 0.37,0.025977859438684654
+-0.92 < num__Current_Backlogs <= -0.31,0.015958535967824615
+-0.18 < num__Assignment_Submission_Pct <= 0.54,0.01591236709395039
+-0.17 < num__Resource_Views <= 0.63,-0.015498350047381197
+cat__Program_AIML <= 0.00,-0.01428975139296618
+num__Forum_Posts > 0.25,0.0122922715725774

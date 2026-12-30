@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Failed_Subjects <= -0.16,0.038703923055692736
+num__Assessment_Score > 0.45,0.013816176777315496
+-0.62 < num__Attendance_Pct <= -0.13,-0.01072399645760331
+-0.31 < num__Current_Backlogs <= 0.30,-0.010197282727080911
+num__Engagement_Score > 0.43,0.009285305072078802
+-0.10 < num__Previous_Backlogs <= 0.60,-0.008753667573856781
+-0.82 < num__CGPA <= 0.05,-0.0071198719003840606
+num__Weekly_Study_Hours > 0.45,0.006961138812616084
+cat__Income_Level_High <= 0.00,-0.005879072320955059
+-0.17 < num__Resource_Views <= 0.63,-0.005650302144509279

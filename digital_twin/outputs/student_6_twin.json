@@ -1,0 +1,45 @@
+{
+    "student_id": "6",
+    "student_profile": {
+        "semester": 1,
+        "program": "CSE",
+        "attendance_pct": 72.17,
+        "current_sgpa": 7.64,
+        "cgpa": 7.83,
+        "dataset_split": "train"
+    },
+    "predictions": {
+        "academic_performance": {
+            "predicted_future_sgpa": 7.452283271916709,
+            "model": "RF + XGBoost Ensemble"
+        },
+        "placement": {
+            "placement_probability_raw": 0.27637188800523144,
+            "model": "RF + XGBoost Voting Regressor",
+            "note": "Raw prediction; verify target scale before displaying as percentage."
+        },
+        "backlog_risk": {
+            "predicted_class": "Low",
+            "class_probabilities": {
+                "High": 0.08300554732131116,
+                "Low": 0.5139719339121671,
+                "Medium": 0.4030225038653603
+            }
+        },
+        "high_risk": {
+            "predicted_class": "0",
+            "class_probabilities": {
+                "0": 0.9052849604221116,
+                "1": 0.09471505075375933
+            }
+        },
+        "behaviour": {
+            "engagement_level": "Medium",
+            "class_probabilities": {
+                "High": 0.007797682356250713,
+                "Low": 0.000762951879712687,
+                "Medium": 0.9914393450566613
+            }
+        }
+    }
+}

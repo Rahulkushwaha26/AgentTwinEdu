@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Failed_Subjects <= -0.16,0.0737642862598044
+-0.31 < num__Current_Backlogs <= 0.30,-0.07264315567287773
+-0.22 < num__Total_Backlog_Burden <= 0.37,-0.030388492848451305
+-0.62 < num__Attendance_Pct <= -0.13,-0.029080468780656697
+0.02 < num__Academic_Average <= 0.65,0.024068052512469545
+num__Engagement_Score > 0.43,0.018379716399412
+-0.16 < num__SGPA <= 0.37,0.017700727782498756
+-0.18 < num__Assignment_Submission_Pct <= 0.54,0.017436050005438748
+0.05 < num__CGPA <= 0.59,0.01741588153247334
+cat__Program_AIML <= 0.00,-0.014301658975527527

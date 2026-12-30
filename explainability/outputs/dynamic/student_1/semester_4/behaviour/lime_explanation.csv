@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Video_Watch_Pct > 0.59,-0.07715300733035463
+-0.62 < num__Attendance_Pct <= -0.13,0.03336792098644252
+-0.69 < num__Assignment_Submission_Pct <= -0.18,0.019849946654382687
+-0.11 < num__Quiz_Attempts <= 0.42,-0.018487645178316154
+num__Weekly_Study_Hours > 0.45,-0.014877106249179014
+-0.68 < num__SGPA <= -0.16,0.013432628715997466
+num__Failed_Subjects <= -0.16,-0.008629435476774928
+num__Placement_Prep_Hours > 0.77,0.008218696586750835
+-0.03 < num__Internal_Marks <= 0.69,0.007680173307086787
+0.19 < num__Lab_Marks <= 0.86,-0.007361313103419902

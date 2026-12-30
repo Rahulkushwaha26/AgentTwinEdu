@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Failed_Subjects <= -0.16,-0.03804272224176992
+0.05 < num__CGPA <= 0.59,-0.012885399654877486
+-0.62 < num__Attendance_Pct <= -0.13,0.011756005386448868
+-0.31 < num__Current_Backlogs <= 0.30,0.011166668481593858
+0.02 < num__Academic_Average <= 0.65,-0.010719941396204845
+-0.18 < num__Assignment_Submission_Pct <= 0.54,-0.009743219240966591
+num__Engagement_Score > 0.43,-0.008795483515586636
+num__Learning_Activity > 0.51,-0.0055193908763862
+cat__Income_Level_High <= 0.00,0.005274645415424859
+-0.16 < num__SGPA <= 0.37,-0.004936319188642032

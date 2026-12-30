@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Avg_Session_Min > 0.48,-0.004383229846437388
+-0.07 < num__LMS_Logins <= 0.44,-0.0036600929473968933
+-0.16 < num__Video_Watch_Pct <= 0.59,-0.0020228566597037707
+num__Forum_Posts > 0.25,-0.001731305586679024
+cat__Income_Level_High <= 0.00,-0.0015215440747985511
+-0.31 < num__Current_Backlogs <= 0.30,0.0014936652032341757
+-0.18 < num__Assignment_Submission_Pct <= 0.54,-0.0013805222776055394
+cat__Program_CSE <= 0.00,0.0012508530562140505
+cat__Program_AI & DS <= 0.00,-0.001151069776055458
+-0.22 < num__Total_Backlog_Burden <= 0.37,0.0011000525481132295

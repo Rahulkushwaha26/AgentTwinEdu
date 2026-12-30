@@ -1,0 +1,45 @@
+{
+    "student_id": "1",
+    "student_profile": {
+        "semester": 4,
+        "program": "IT",
+        "attendance_pct": 73.31,
+        "current_sgpa": 7.92,
+        "cgpa": 7.77,
+        "dataset_split": "test"
+    },
+    "predictions": {
+        "academic_performance": {
+            "predicted_future_sgpa": 7.608075453821816,
+            "model": "RF + XGBoost Ensemble"
+        },
+        "placement": {
+            "placement_probability_raw": 0.47708867069034955,
+            "model": "RF + XGBoost Voting Regressor",
+            "note": "Raw prediction; verify target scale before displaying as percentage."
+        },
+        "backlog_risk": {
+            "predicted_class": "Low",
+            "class_probabilities": {
+                "High": 0.10235637627872482,
+                "Low": 0.620103932429938,
+                "Medium": 0.2775396559010792
+            }
+        },
+        "high_risk": {
+            "predicted_class": "0",
+            "class_probabilities": {
+                "0": 0.9037357686820717,
+                "1": 0.0962642331805732
+            }
+        },
+        "behaviour": {
+            "engagement_level": "Medium",
+            "class_probabilities": {
+                "High": 0.11415446143920796,
+                "Low": 7.829681207178045e-05,
+                "Medium": 0.8857672371066594
+            }
+        }
+    }
+}

@@ -1,0 +1,937 @@
+{
+    "student_id": "1",
+    "semester": 1,
+    "dataset_split": "test",
+    "agents": {
+        "academic": {
+            "status": "success",
+            "prediction": 7.835322603098549,
+            "shap": [
+                {
+                    "model": "random_forest",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\academic\\shap_random_forest.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\academic\\shap_random_forest.csv",
+                    "top_features": [
+                        {
+                            "Feature": "numeric__Attendance_Pct",
+                            "Feature_Value": 75.36,
+                            "SHAP_Contribution": -0.07175393310284753,
+                            "Absolute_Contribution": 0.07175393310284753
+                        },
+                        {
+                            "Feature": "numeric__SGPA",
+                            "Feature_Value": 8.17,
+                            "SHAP_Contribution": 0.06744295128938044,
+                            "Absolute_Contribution": 0.06744295128938044
+                        },
+                        {
+                            "Feature": "numeric__Engagement_Score",
+                            "Feature_Value": 67.95,
+                            "SHAP_Contribution": 0.040060429434477234,
+                            "Absolute_Contribution": 0.040060429434477234
+                        },
+                        {
+                            "Feature": "numeric__Assignment_Submission_Pct",
+                            "Feature_Value": 75.87,
+                            "SHAP_Contribution": -0.02324225039715313,
+                            "Absolute_Contribution": 0.02324225039715313
+                        },
+                        {
+                            "Feature": "numeric__CGPA",
+                            "Feature_Value": 8.25,
+                            "SHAP_Contribution": 0.00677094331777753,
+                            "Absolute_Contribution": 0.00677094331777753
+                        },
+                        {
+                            "Feature": "numeric__Admission_Score",
+                            "Feature_Value": 79.66,
+                            "SHAP_Contribution": -0.0038530232338521665,
+                            "Absolute_Contribution": 0.0038530232338521665
+                        },
+                        {
+                            "Feature": "numeric__LMS_Logins",
+                            "Feature_Value": 35.0,
+                            "SHAP_Contribution": -0.0037660270728484897,
+                            "Absolute_Contribution": 0.0037660270728484897
+                        },
+                        {
+                            "Feature": "numeric__Semester",
+                            "Feature_Value": 1.0,
+                            "SHAP_Contribution": 0.002527294756429612,
+                            "Absolute_Contribution": 0.002527294756429612
+                        },
+                        {
+                            "Feature": "numeric__Assignment_Score",
+                            "Feature_Value": 77.35,
+                            "SHAP_Contribution": -0.0025265322316374607,
+                            "Absolute_Contribution": 0.0025265322316374607
+                        },
+                        {
+                            "Feature": "numeric__Current_Backlogs",
+                            "Feature_Value": 3.0,
+                            "SHAP_Contribution": -0.0016969491806435805,
+                            "Absolute_Contribution": 0.0016969491806435805
+                        }
+                    ]
+                },
+                {
+                    "model": "xgboost",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\academic\\shap_xgboost.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\academic\\shap_xgboost.csv",
+                    "top_features": [
+                        {
+                            "Feature": "numeric__SGPA",
+                            "Feature_Value": 8.17,
+                            "SHAP_Contribution": 0.07574112713336945,
+                            "Absolute_Contribution": 0.07574112713336945
+                        },
+                        {
+                            "Feature": "numeric__Attendance_Pct",
+                            "Feature_Value": 75.36,
+                            "SHAP_Contribution": -0.05658469349145889,
+                            "Absolute_Contribution": 0.05658469349145889
+                        },
+                        {
+                            "Feature": "numeric__Engagement_Score",
+                            "Feature_Value": 67.95,
+                            "SHAP_Contribution": 0.05431792140007019,
+                            "Absolute_Contribution": 0.05431792140007019
+                        },
+                        {
+                            "Feature": "numeric__CGPA",
+                            "Feature_Value": 8.25,
+                            "SHAP_Contribution": 0.027286836877465248,
+                            "Absolute_Contribution": 0.027286836877465248
+                        },
+                        {
+                            "Feature": "numeric__Assignment_Submission_Pct",
+                            "Feature_Value": 75.87,
+                            "SHAP_Contribution": -0.01841275580227375,
+                            "Absolute_Contribution": 0.01841275580227375
+                        },
+                        {
+                            "Feature": "numeric__Lab_Marks",
+                            "Feature_Value": 71.64,
+                            "SHAP_Contribution": 0.007508476264774799,
+                            "Absolute_Contribution": 0.007508476264774799
+                        },
+                        {
+                            "Feature": "numeric__Avg_Session_Min",
+                            "Feature_Value": 87.99,
+                            "SHAP_Contribution": -0.006203634198755026,
+                            "Absolute_Contribution": 0.006203634198755026
+                        },
+                        {
+                            "Feature": "numeric__Internal_Marks",
+                            "Feature_Value": 81.61,
+                            "SHAP_Contribution": 0.0061305551789700985,
+                            "Absolute_Contribution": 0.0061305551789700985
+                        },
+                        {
+                            "Feature": "categorical__Engagement_Level_High",
+                            "Feature_Value": 0.0,
+                            "SHAP_Contribution": -0.0042090751230716705,
+                            "Absolute_Contribution": 0.0042090751230716705
+                        },
+                        {
+                            "Feature": "categorical__Income_Level_Middle",
+                            "Feature_Value": 0.0,
+                            "SHAP_Contribution": 0.004075116477906704,
+                            "Absolute_Contribution": 0.004075116477906704
+                        }
+                    ]
+                }
+            ],
+            "lime": {
+                "html": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\academic\\lime_explanation.html",
+                "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\academic\\lime_explanation.csv",
+                "features": [
+                    {
+                        "Feature": "numeric__Engagement_Score > 67.27",
+                        "LIME_Contribution": 0.15347436144692192
+                    },
+                    {
+                        "Feature": "7.99 < numeric__SGPA <= 8.26",
+                        "LIME_Contribution": 0.10034426962683285
+                    },
+                    {
+                        "Feature": "8.16 < numeric__CGPA <= 8.43",
+                        "LIME_Contribution": 0.07091589106705105
+                    },
+                    {
+                        "Feature": "72.50 < numeric__Attendance_Pct <= 76.47",
+                        "LIME_Contribution": -0.057368793224887596
+                    },
+                    {
+                        "Feature": "categorical__Gender_Other <= 0.00",
+                        "LIME_Contribution": 0.056976403560252846
+                    },
+                    {
+                        "Feature": "75.81 < numeric__Assignment_Submission_Pct <= 81.46",
+                        "LIME_Contribution": 0.04990750432591011
+                    },
+                    {
+                        "Feature": "categorical__Income_Level_High <= 0.00",
+                        "LIME_Contribution": 0.03271885889475746
+                    },
+                    {
+                        "Feature": "numeric__Learning_Activity > 156.25",
+                        "LIME_Contribution": -0.029647723395763343
+                    },
+                    {
+                        "Feature": "categorical__Income_Level_Low > 0.00",
+                        "LIME_Contribution": 0.027174809972578817
+                    },
+                    {
+                        "Feature": "2.00 < numeric__Current_Backlogs <= 3.00",
+                        "LIME_Contribution": -0.025986533457224154
+                    }
+                ]
+            }
+        },
+        "placement": {
+            "status": "success",
+            "prediction": 0.39654915356356735,
+            "shap": [
+                {
+                    "model": "random_forest",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\placement\\shap_random_forest.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\placement\\shap_random_forest.csv",
+                    "top_features": [
+                        {
+                            "Feature": "num__Internship",
+                            "Feature_Value": 1.548932758945886,
+                            "SHAP_Contribution": 0.08302350316953593,
+                            "Absolute_Contribution": 0.08302350316953593
+                        },
+                        {
+                            "Feature": "num__Projects_Count",
+                            "Feature_Value": -0.9712462837244484,
+                            "SHAP_Contribution": -0.04309755255849404,
+                            "Absolute_Contribution": 0.04309755255849404
+                        },
+                        {
+                            "Feature": "num__Certifications_Count",
+                            "Feature_Value": -1.1573390143133093,
+                            "SHAP_Contribution": -0.023976030009435777,
+                            "Absolute_Contribution": 0.023976030009435777
+                        },
+                        {
+                            "Feature": "num__Placement_Skill_Average",
+                            "Feature_Value": 0.041221471603709016,
+                            "SHAP_Contribution": -0.020112190953195892,
+                            "Absolute_Contribution": 0.020112190953195892
+                        },
+                        {
+                            "Feature": "num__DSA_Score",
+                            "Feature_Value": 0.4924931510310613,
+                            "SHAP_Contribution": -0.011061472188649234,
+                            "Absolute_Contribution": 0.011061472188649234
+                        },
+                        {
+                            "Feature": "num__Coding_Score",
+                            "Feature_Value": 0.40469069781019146,
+                            "SHAP_Contribution": 0.008323034629932743,
+                            "Absolute_Contribution": 0.008323034629932743
+                        },
+                        {
+                            "Feature": "num__CGPA",
+                            "Feature_Value": 0.23434164097131469,
+                            "SHAP_Contribution": 0.0032141175192002772,
+                            "Absolute_Contribution": 0.0032141175192002772
+                        },
+                        {
+                            "Feature": "num__Aptitude_Score",
+                            "Feature_Value": -1.1571799840959665,
+                            "SHAP_Contribution": -0.0025904161646758627,
+                            "Absolute_Contribution": 0.0025904161646758627
+                        },
+                        {
+                            "Feature": "num__Future_SGPA",
+                            "Feature_Value": -0.7557888501079779,
+                            "SHAP_Contribution": -0.0022441473129591813,
+                            "Absolute_Contribution": 0.0022441473129591813
+                        },
+                        {
+                            "Feature": "num__GitHub_Activity",
+                            "Feature_Value": 0.28811938076621035,
+                            "SHAP_Contribution": 0.0019332050013055055,
+                            "Absolute_Contribution": 0.0019332050013055055
+                        }
+                    ]
+                },
+                {
+                    "model": "xgboost",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\placement\\shap_xgboost.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\placement\\shap_xgboost.csv",
+                    "top_features": [
+                        {
+                            "Feature": "num__Internship",
+                            "Feature_Value": 1.548932758945886,
+                            "SHAP_Contribution": 0.07605240494012833,
+                            "Absolute_Contribution": 0.07605240494012833
+                        },
+                        {
+                            "Feature": "num__Projects_Count",
+                            "Feature_Value": -0.9712462837244484,
+                            "SHAP_Contribution": -0.040418341755867004,
+                            "Absolute_Contribution": 0.040418341755867004
+                        },
+                        {
+                            "Feature": "num__Certifications_Count",
+                            "Feature_Value": -1.1573390143133093,
+                            "SHAP_Contribution": -0.032125938683748245,
+                            "Absolute_Contribution": 0.032125938683748245
+                        },
+                        {
+                            "Feature": "num__DSA_Score",
+                            "Feature_Value": 0.4924931510310613,
+                            "SHAP_Contribution": -0.013027667067945004,
+                            "Absolute_Contribution": 0.013027667067945004
+                        },
+                        {
+                            "Feature": "num__Coding_Score",
+                            "Feature_Value": 0.40469069781019146,
+                            "SHAP_Contribution": 0.011974422261118889,
+                            "Absolute_Contribution": 0.011974422261118889
+                        },
+                        {
+                            "Feature": "num__Aptitude_Score",
+                            "Feature_Value": -1.1571799840959665,
+                            "SHAP_Contribution": -0.009591092355549335,
+                            "Absolute_Contribution": 0.009591092355549335
+                        },
+                        {
+                            "Feature": "num__Placement_Skill_Average",
+                            "Feature_Value": 0.041221471603709016,
+                            "SHAP_Contribution": -0.006751239765435457,
+                            "Absolute_Contribution": 0.006751239765435457
+                        },
+                        {
+                            "Feature": "num__CGPA",
+                            "Feature_Value": 0.23434164097131469,
+                            "SHAP_Contribution": 0.005256026051938534,
+                            "Absolute_Contribution": 0.005256026051938534
+                        },
+                        {
+                            "Feature": "num__Technical_Skill_Average",
+                            "Feature_Value": -0.020642251904230982,
+                            "SHAP_Contribution": -0.005080857779830694,
+                            "Absolute_Contribution": 0.005080857779830694
+                        },
+                        {
+                            "Feature": "num__GitHub_Activity",
+                            "Feature_Value": 0.28811938076621035,
+                            "SHAP_Contribution": 0.0043430691584944725,
+                            "Absolute_Contribution": 0.0043430691584944725
+                        }
+                    ]
+                }
+            ],
+            "lime": {
+                "html": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\placement\\lime_explanation.html",
+                "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\placement\\lime_explanation.csv",
+                "features": [
+                    {
+                        "Feature": "-0.65 < num__Internship <= 1.55",
+                        "LIME_Contribution": 0.11342269466067419
+                    },
+                    {
+                        "Feature": "num__Projects_Count <= -0.97",
+                        "LIME_Contribution": -0.06369647519588964
+                    },
+                    {
+                        "Feature": "-0.98 < num__Placement_Skill_Average <= 0.06",
+                        "LIME_Contribution": -0.05703484525142594
+                    },
+                    {
+                        "Feature": "num__Certifications_Count <= -1.16",
+                        "LIME_Contribution": -0.04627841967542454
+                    },
+                    {
+                        "Feature": "cat__Gender_Other <= 0.00",
+                        "LIME_Contribution": -0.04215139016536311
+                    },
+                    {
+                        "Feature": "-0.12 < num__DSA_Score <= 0.60",
+                        "LIME_Contribution": -0.019370726035495597
+                    },
+                    {
+                        "Feature": "-0.10 < num__GitHub_Activity <= 0.68",
+                        "LIME_Contribution": 0.016261671398256582
+                    },
+                    {
+                        "Feature": "num__Aptitude_Score <= -0.84",
+                        "LIME_Contribution": -0.013933157131157987
+                    },
+                    {
+                        "Feature": "cat__Backlog_Risk_High <= 0.00",
+                        "LIME_Contribution": 0.013778467288878259
+                    },
+                    {
+                        "Feature": "num__Failed_Subjects <= -0.16",
+                        "LIME_Contribution": 0.013711659106538314
+                    }
+                ]
+            }
+        },
+        "backlog_risk": {
+            "status": "success",
+            "prediction": "Low",
+            "shap": [
+                {
+                    "model": "random_forest",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\backlog_risk\\shap_random_forest.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\backlog_risk\\shap_random_forest.csv",
+                    "top_features": [
+                        {
+                            "Feature": "num__Current_Backlogs",
+                            "Feature_Value": 0.3015080796967881,
+                            "SHAP_Contribution": -0.03161924513972877,
+                            "Absolute_Contribution": 0.03161924513972877
+                        },
+                        {
+                            "Feature": "num__Failed_Subjects",
+                            "Feature_Value": -0.15602968222334979,
+                            "SHAP_Contribution": 0.021748268497518746,
+                            "Absolute_Contribution": 0.021748268497518746
+                        },
+                        {
+                            "Feature": "num__Previous_Backlogs",
+                            "Feature_Value": -0.09853317456602843,
+                            "SHAP_Contribution": 0.020604690155151244,
+                            "Absolute_Contribution": 0.020604690155151244
+                        },
+                        {
+                            "Feature": "num__Assessment_Score",
+                            "Feature_Value": -0.5359946777480566,
+                            "SHAP_Contribution": -0.019138862253388917,
+                            "Absolute_Contribution": 0.019138862253388917
+                        },
+                        {
+                            "Feature": "num__SGPA",
+                            "Feature_Value": 0.1898014710459061,
+                            "SHAP_Contribution": 0.016778504380250556,
+                            "Absolute_Contribution": 0.016778504380250556
+                        },
+                        {
+                            "Feature": "num__Attendance_Pct",
+                            "Feature_Value": -0.27015012147776535,
+                            "SHAP_Contribution": -0.015524759607652584,
+                            "Absolute_Contribution": 0.015524759607652584
+                        },
+                        {
+                            "Feature": "num__Engagement_Score",
+                            "Feature_Value": 0.5085076183075797,
+                            "SHAP_Contribution": 0.014544923450035286,
+                            "Absolute_Contribution": 0.014544923450035286
+                        },
+                        {
+                            "Feature": "num__Academic_Average",
+                            "Feature_Value": 0.08790824802270611,
+                            "SHAP_Contribution": 0.012658974120236588,
+                            "Absolute_Contribution": 0.012658974120236588
+                        },
+                        {
+                            "Feature": "num__Weekly_Study_Hours",
+                            "Feature_Value": 0.3209807205892187,
+                            "SHAP_Contribution": 0.012494164803097592,
+                            "Absolute_Contribution": 0.012494164803097592
+                        },
+                        {
+                            "Feature": "num__CGPA",
+                            "Feature_Value": 0.23434164097131469,
+                            "SHAP_Contribution": 0.008916358880654835,
+                            "Absolute_Contribution": 0.008916358880654835
+                        }
+                    ]
+                },
+                {
+                    "model": "xgboost",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\backlog_risk\\shap_xgboost.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\backlog_risk\\shap_xgboost.csv",
+                    "top_features": [
+                        {
+                            "Feature": "num__Engagement_Score",
+                            "Feature_Value": 0.5085076183075797,
+                            "SHAP_Contribution": 0.07400934398174286,
+                            "Absolute_Contribution": 0.07400934398174286
+                        },
+                        {
+                            "Feature": "num__Failed_Subjects",
+                            "Feature_Value": -0.15602968222334979,
+                            "SHAP_Contribution": 0.06790624558925629,
+                            "Absolute_Contribution": 0.06790624558925629
+                        },
+                        {
+                            "Feature": "num__Current_Backlogs",
+                            "Feature_Value": 0.3015080796967881,
+                            "SHAP_Contribution": 0.04889705404639244,
+                            "Absolute_Contribution": 0.04889705404639244
+                        },
+                        {
+                            "Feature": "num__Attendance_Pct",
+                            "Feature_Value": -0.27015012147776535,
+                            "SHAP_Contribution": -0.028670955449342728,
+                            "Absolute_Contribution": 0.028670955449342728
+                        },
+                        {
+                            "Feature": "num__Total_Backlog_Burden",
+                            "Feature_Value": 0.071306145690409,
+                            "SHAP_Contribution": 0.02306850254535675,
+                            "Absolute_Contribution": 0.02306850254535675
+                        },
+                        {
+                            "Feature": "num__CGPA",
+                            "Feature_Value": 0.23434164097131469,
+                            "SHAP_Contribution": 0.020444201305508614,
+                            "Absolute_Contribution": 0.020444201305508614
+                        },
+                        {
+                            "Feature": "num__Quiz_Attempts",
+                            "Feature_Value": -0.11292806792211729,
+                            "SHAP_Contribution": 0.019568990916013718,
+                            "Absolute_Contribution": 0.019568990916013718
+                        },
+                        {
+                            "Feature": "num__Age",
+                            "Feature_Value": -1.4819757040357142,
+                            "SHAP_Contribution": -0.015022323466837406,
+                            "Absolute_Contribution": 0.015022323466837406
+                        },
+                        {
+                            "Feature": "num__Assessment_Score",
+                            "Feature_Value": -0.5359946777480566,
+                            "SHAP_Contribution": -0.014557949267327785,
+                            "Absolute_Contribution": 0.014557949267327785
+                        },
+                        {
+                            "Feature": "num__Aptitude_Score",
+                            "Feature_Value": -1.1571799840959665,
+                            "SHAP_Contribution": -0.013225833885371685,
+                            "Absolute_Contribution": 0.013225833885371685
+                        }
+                    ]
+                }
+            ],
+            "lime": {
+                "html": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\backlog_risk\\lime_explanation.html",
+                "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\backlog_risk\\lime_explanation.csv",
+                "features": [
+                    {
+                        "Feature": "num__Failed_Subjects <= -0.16",
+                        "LIME_Contribution": 0.0737642862598044
+                    },
+                    {
+                        "Feature": "-0.31 < num__Current_Backlogs <= 0.30",
+                        "LIME_Contribution": -0.07264315567287773
+                    },
+                    {
+                        "Feature": "-0.22 < num__Total_Backlog_Burden <= 0.37",
+                        "LIME_Contribution": -0.030388492848451305
+                    },
+                    {
+                        "Feature": "-0.62 < num__Attendance_Pct <= -0.13",
+                        "LIME_Contribution": -0.029080468780656697
+                    },
+                    {
+                        "Feature": "0.02 < num__Academic_Average <= 0.65",
+                        "LIME_Contribution": 0.024068052512469545
+                    },
+                    {
+                        "Feature": "num__Engagement_Score > 0.43",
+                        "LIME_Contribution": 0.018379716399412
+                    },
+                    {
+                        "Feature": "-0.16 < num__SGPA <= 0.37",
+                        "LIME_Contribution": 0.017700727782498756
+                    },
+                    {
+                        "Feature": "-0.18 < num__Assignment_Submission_Pct <= 0.54",
+                        "LIME_Contribution": 0.017436050005438748
+                    },
+                    {
+                        "Feature": "0.05 < num__CGPA <= 0.59",
+                        "LIME_Contribution": 0.01741588153247334
+                    },
+                    {
+                        "Feature": "cat__Program_AIML <= 0.00",
+                        "LIME_Contribution": -0.014301658975527527
+                    }
+                ]
+            }
+        },
+        "high_risk": {
+            "status": "success",
+            "prediction": "0",
+            "shap": [
+                {
+                    "model": "random_forest",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\high_risk\\shap_random_forest.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\high_risk\\shap_random_forest.csv",
+                    "top_features": [
+                        {
+                            "Feature": "num__Total_Backlog_Burden",
+                            "Feature_Value": 0.071306145690409,
+                            "SHAP_Contribution": 0.05062034471790017,
+                            "Absolute_Contribution": 0.05062034471790017
+                        },
+                        {
+                            "Feature": "num__CGPA",
+                            "Feature_Value": 0.23434164097131469,
+                            "SHAP_Contribution": 0.044975350555850946,
+                            "Absolute_Contribution": 0.044975350555850946
+                        },
+                        {
+                            "Feature": "num__Current_Backlogs",
+                            "Feature_Value": 0.3015080796967881,
+                            "SHAP_Contribution": 0.040467748428781355,
+                            "Absolute_Contribution": 0.040467748428781355
+                        },
+                        {
+                            "Feature": "num__Failed_Subjects",
+                            "Feature_Value": -0.15602968222334979,
+                            "SHAP_Contribution": 0.03469179838475966,
+                            "Absolute_Contribution": 0.03469179838475966
+                        },
+                        {
+                            "Feature": "num__SGPA",
+                            "Feature_Value": 0.1898014710459061,
+                            "SHAP_Contribution": 0.028661903421039848,
+                            "Absolute_Contribution": 0.028661903421039848
+                        },
+                        {
+                            "Feature": "num__Engagement_Score",
+                            "Feature_Value": 0.5085076183075797,
+                            "SHAP_Contribution": 0.025382382811506777,
+                            "Absolute_Contribution": 0.025382382811506777
+                        },
+                        {
+                            "Feature": "num__Previous_Backlogs",
+                            "Feature_Value": -0.09853317456602843,
+                            "SHAP_Contribution": 0.025230684192063493,
+                            "Absolute_Contribution": 0.025230684192063493
+                        },
+                        {
+                            "Feature": "num__Weekly_Study_Hours",
+                            "Feature_Value": 0.3209807205892187,
+                            "SHAP_Contribution": 0.018514972561173803,
+                            "Absolute_Contribution": 0.018514972561173803
+                        },
+                        {
+                            "Feature": "num__Academic_Average",
+                            "Feature_Value": 0.08790824802270611,
+                            "SHAP_Contribution": 0.01737897515283371,
+                            "Absolute_Contribution": 0.01737897515283371
+                        },
+                        {
+                            "Feature": "num__Assignment_Submission_Pct",
+                            "Feature_Value": -0.16945512143551522,
+                            "SHAP_Contribution": 0.013917561549661063,
+                            "Absolute_Contribution": 0.013917561549661063
+                        }
+                    ]
+                },
+                {
+                    "model": "xgboost",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\high_risk\\shap_xgboost.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\high_risk\\shap_xgboost.csv",
+                    "top_features": [
+                        {
+                            "Feature": "num__CGPA",
+                            "Feature_Value": 0.23434164097131469,
+                            "SHAP_Contribution": -0.19973209500312805,
+                            "Absolute_Contribution": 0.19973209500312805
+                        },
+                        {
+                            "Feature": "num__Failed_Subjects",
+                            "Feature_Value": -0.15602968222334979,
+                            "SHAP_Contribution": -0.179922953248024,
+                            "Absolute_Contribution": 0.179922953248024
+                        },
+                        {
+                            "Feature": "num__Total_Backlog_Burden",
+                            "Feature_Value": 0.071306145690409,
+                            "SHAP_Contribution": -0.1682867854833603,
+                            "Absolute_Contribution": 0.1682867854833603
+                        },
+                        {
+                            "Feature": "num__Engagement_Score",
+                            "Feature_Value": 0.5085076183075797,
+                            "SHAP_Contribution": -0.15533678233623505,
+                            "Absolute_Contribution": 0.15533678233623505
+                        },
+                        {
+                            "Feature": "num__Current_Backlogs",
+                            "Feature_Value": 0.3015080796967881,
+                            "SHAP_Contribution": -0.13282181322574615,
+                            "Absolute_Contribution": 0.13282181322574615
+                        },
+                        {
+                            "Feature": "num__Assessment_Score",
+                            "Feature_Value": -0.5359946777480566,
+                            "SHAP_Contribution": 0.07747479528188705,
+                            "Absolute_Contribution": 0.07747479528188705
+                        },
+                        {
+                            "Feature": "num__Communication_Score",
+                            "Feature_Value": 0.22566373385478114,
+                            "SHAP_Contribution": 0.04623791575431824,
+                            "Absolute_Contribution": 0.04623791575431824
+                        },
+                        {
+                            "Feature": "num__Assignment_Submission_Pct",
+                            "Feature_Value": -0.16945512143551522,
+                            "SHAP_Contribution": -0.042043693363666534,
+                            "Absolute_Contribution": 0.042043693363666534
+                        },
+                        {
+                            "Feature": "num__SGPA",
+                            "Feature_Value": 0.1898014710459061,
+                            "SHAP_Contribution": -0.039633579552173615,
+                            "Absolute_Contribution": 0.039633579552173615
+                        },
+                        {
+                            "Feature": "num__Placement_Skill_Average",
+                            "Feature_Value": 0.041221471603709016,
+                            "SHAP_Contribution": 0.030099056661128998,
+                            "Absolute_Contribution": 0.030099056661128998
+                        }
+                    ]
+                }
+            ],
+            "lime": {
+                "html": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\high_risk\\lime_explanation.html",
+                "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\high_risk\\lime_explanation.csv",
+                "features": [
+                    {
+                        "Feature": "num__Failed_Subjects <= -0.16",
+                        "LIME_Contribution": -0.03804272224176992
+                    },
+                    {
+                        "Feature": "0.05 < num__CGPA <= 0.59",
+                        "LIME_Contribution": -0.012885399654877486
+                    },
+                    {
+                        "Feature": "-0.62 < num__Attendance_Pct <= -0.13",
+                        "LIME_Contribution": 0.011756005386448868
+                    },
+                    {
+                        "Feature": "-0.31 < num__Current_Backlogs <= 0.30",
+                        "LIME_Contribution": 0.011166668481593858
+                    },
+                    {
+                        "Feature": "0.02 < num__Academic_Average <= 0.65",
+                        "LIME_Contribution": -0.010719941396204845
+                    },
+                    {
+                        "Feature": "-0.18 < num__Assignment_Submission_Pct <= 0.54",
+                        "LIME_Contribution": -0.009743219240966591
+                    },
+                    {
+                        "Feature": "num__Engagement_Score > 0.43",
+                        "LIME_Contribution": -0.008795483515586636
+                    },
+                    {
+                        "Feature": "num__Learning_Activity > 0.51",
+                        "LIME_Contribution": -0.0055193908763862
+                    },
+                    {
+                        "Feature": "cat__Income_Level_High <= 0.00",
+                        "LIME_Contribution": 0.005274645415424859
+                    },
+                    {
+                        "Feature": "-0.16 < num__SGPA <= 0.37",
+                        "LIME_Contribution": -0.004936319188642032
+                    }
+                ]
+            }
+        },
+        "behaviour": {
+            "status": "success",
+            "prediction": "Medium",
+            "shap": [
+                {
+                    "model": "random_forest",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\behaviour\\shap_random_forest.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\behaviour\\shap_random_forest.csv",
+                    "top_features": [
+                        {
+                            "Feature": "num__LMS_Logins",
+                            "Feature_Value": 0.047315319654468176,
+                            "SHAP_Contribution": 0.14895551183702452,
+                            "Absolute_Contribution": 0.14895551183702452
+                        },
+                        {
+                            "Feature": "num__Quiz_Attempts",
+                            "Feature_Value": -0.11292806792211729,
+                            "SHAP_Contribution": 0.11484167146006335,
+                            "Absolute_Contribution": 0.11484167146006335
+                        },
+                        {
+                            "Feature": "num__Assignment_Submission_Pct",
+                            "Feature_Value": -0.16945512143551522,
+                            "SHAP_Contribution": 0.08714185457452187,
+                            "Absolute_Contribution": 0.08714185457452187
+                        },
+                        {
+                            "Feature": "num__Attendance_Pct",
+                            "Feature_Value": -0.27015012147776535,
+                            "SHAP_Contribution": 0.03662020574438733,
+                            "Absolute_Contribution": 0.03662020574438733
+                        },
+                        {
+                            "Feature": "num__Resource_Views",
+                            "Feature_Value": 0.9860844411240661,
+                            "SHAP_Contribution": -0.02183384990853849,
+                            "Absolute_Contribution": 0.02183384990853849
+                        },
+                        {
+                            "Feature": "num__Video_Watch_Pct",
+                            "Feature_Value": 0.38487483329167727,
+                            "SHAP_Contribution": 0.01934905852733099,
+                            "Absolute_Contribution": 0.01934905852733099
+                        },
+                        {
+                            "Feature": "num__Avg_Session_Min",
+                            "Feature_Value": 0.8121943265711631,
+                            "SHAP_Contribution": -0.017245663425869338,
+                            "Absolute_Contribution": 0.017245663425869338
+                        },
+                        {
+                            "Feature": "num__Forum_Posts",
+                            "Feature_Value": 0.8268144697734634,
+                            "SHAP_Contribution": -0.010453845870985504,
+                            "Absolute_Contribution": 0.010453845870985504
+                        },
+                        {
+                            "Feature": "num__SGPA",
+                            "Feature_Value": 0.1898014710459061,
+                            "SHAP_Contribution": 0.008115882299853657,
+                            "Absolute_Contribution": 0.008115882299853657
+                        },
+                        {
+                            "Feature": "num__Assessment_Score",
+                            "Feature_Value": -0.5359946777480566,
+                            "SHAP_Contribution": 0.007709034789454053,
+                            "Absolute_Contribution": 0.007709034789454053
+                        }
+                    ]
+                },
+                {
+                    "model": "xgboost",
+                    "plot": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\behaviour\\shap_xgboost.png",
+                    "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\behaviour\\shap_xgboost.csv",
+                    "top_features": [
+                        {
+                            "Feature": "num__LMS_Logins",
+                            "Feature_Value": 0.047315319654468176,
+                            "SHAP_Contribution": 0.40221771597862244,
+                            "Absolute_Contribution": 0.40221771597862244
+                        },
+                        {
+                            "Feature": "num__Quiz_Attempts",
+                            "Feature_Value": -0.11292806792211729,
+                            "SHAP_Contribution": 0.2818213403224945,
+                            "Absolute_Contribution": 0.2818213403224945
+                        },
+                        {
+                            "Feature": "num__Assignment_Submission_Pct",
+                            "Feature_Value": -0.16945512143551522,
+                            "SHAP_Contribution": 0.2797386646270752,
+                            "Absolute_Contribution": 0.2797386646270752
+                        },
+                        {
+                            "Feature": "num__Avg_Session_Min",
+                            "Feature_Value": 0.8121943265711631,
+                            "SHAP_Contribution": -0.23737847805023193,
+                            "Absolute_Contribution": 0.23737847805023193
+                        },
+                        {
+                            "Feature": "num__Attendance_Pct",
+                            "Feature_Value": -0.27015012147776535,
+                            "SHAP_Contribution": 0.17768700420856476,
+                            "Absolute_Contribution": 0.17768700420856476
+                        },
+                        {
+                            "Feature": "num__Resource_Views",
+                            "Feature_Value": 0.9860844411240661,
+                            "SHAP_Contribution": -0.04537598043680191,
+                            "Absolute_Contribution": 0.04537598043680191
+                        },
+                        {
+                            "Feature": "num__Video_Watch_Pct",
+                            "Feature_Value": 0.38487483329167727,
+                            "SHAP_Contribution": 0.0318753644824028,
+                            "Absolute_Contribution": 0.0318753644824028
+                        },
+                        {
+                            "Feature": "num__Aptitude_Score",
+                            "Feature_Value": -1.1571799840959665,
+                            "SHAP_Contribution": 0.023624058812856674,
+                            "Absolute_Contribution": 0.023624058812856674
+                        },
+                        {
+                            "Feature": "cat__Program_IT",
+                            "Feature_Value": 1.0,
+                            "SHAP_Contribution": 0.01370401494204998,
+                            "Absolute_Contribution": 0.01370401494204998
+                        },
+                        {
+                            "Feature": "num__Communication_Score",
+                            "Feature_Value": 0.22566373385478114,
+                            "SHAP_Contribution": -0.011196207255125046,
+                            "Absolute_Contribution": 0.011196207255125046
+                        }
+                    ]
+                }
+            ],
+            "lime": {
+                "html": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\behaviour\\lime_explanation.html",
+                "csv": "D:\\AgentTwinEdu_Project_Structure\\AgentTwinEdu\\explainability\\outputs\\student_1\\semester_1\\behaviour\\lime_explanation.csv",
+                "features": [
+                    {
+                        "Feature": "num__Avg_Session_Min > 0.48",
+                        "LIME_Contribution": -0.004383229846437388
+                    },
+                    {
+                        "Feature": "-0.07 < num__LMS_Logins <= 0.44",
+                        "LIME_Contribution": -0.0036600929473968933
+                    },
+                    {
+                        "Feature": "-0.16 < num__Video_Watch_Pct <= 0.59",
+                        "LIME_Contribution": -0.0020228566597037707
+                    },
+                    {
+                        "Feature": "num__Forum_Posts > 0.25",
+                        "LIME_Contribution": -0.001731305586679024
+                    },
+                    {
+                        "Feature": "cat__Income_Level_High <= 0.00",
+                        "LIME_Contribution": -0.0015215440747985511
+                    },
+                    {
+                        "Feature": "-0.31 < num__Current_Backlogs <= 0.30",
+                        "LIME_Contribution": 0.0014936652032341757
+                    },
+                    {
+                        "Feature": "-0.18 < num__Assignment_Submission_Pct <= 0.54",
+                        "LIME_Contribution": -0.0013805222776055394
+                    },
+                    {
+                        "Feature": "cat__Program_CSE <= 0.00",
+                        "LIME_Contribution": 0.0012508530562140505
+                    },
+                    {
+                        "Feature": "cat__Program_AI & DS <= 0.00",
+                        "LIME_Contribution": -0.001151069776055458
+                    },
+                    {
+                        "Feature": "-0.22 < num__Total_Backlog_Burden <= 0.37",
+                        "LIME_Contribution": 0.0011000525481132295
+                    }
+                ]
+            }
+        }
+    }
+}

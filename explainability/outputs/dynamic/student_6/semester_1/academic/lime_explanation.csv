@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+numeric__SGPA <= 7.73,-0.32961790702918564
+numeric__Attendance_Pct <= 72.50,-0.22202286955454922
+55.45 < numeric__Engagement_Score <= 62.05,-0.05570943508674461
+categorical__Gender_Other <= 0.00,0.04698951999178734
+7.71 < numeric__CGPA <= 8.16,-0.03687282455215534
+66.92 < numeric__Assessment_Score <= 71.81,-0.028746317834538293
+71.79 < numeric__Assignment_Submission_Pct <= 75.81,-0.02572666725882147
+0.00 < categorical__Gender_Female <= 1.00,0.021521054199872176
+numeric__LMS_Logins <= 27.00,0.019390452751627357
+categorical__Income_Level_Low <= 0.00,-0.01922157658240313

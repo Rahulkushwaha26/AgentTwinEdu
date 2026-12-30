@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__LMS_Logins > 0.44,-0.004677032368450209
+num__Quiz_Attempts > 0.42,-0.0029098438965736327
+-0.16 < num__Video_Watch_Pct <= 0.59,-0.0021513056315154763
+-0.18 < num__Assignment_Submission_Pct <= 0.54,-0.0018792200000128864
+cat__Income_Level_High <= 0.00,-0.0014592924388153897
+num__Placement_Prep_Hours > 0.77,-0.0013852709965384749
+num__Forum_Posts > 0.25,-0.0013369866672577405
+-0.84 < num__Avg_Session_Min <= -0.29,-0.0012774542498858769
+num__Assignment_Score <= -0.70,0.0011161721095164525
+cat__Program_CSE <= 0.00,0.0011067881837061324

@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+numeric__SGPA > 8.26,0.3382268157067499
+numeric__Attendance_Pct > 82.76,0.24598852944051067
+numeric__Assignment_Submission_Pct > 81.46,0.09733513099524234
+62.05 < numeric__Engagement_Score <= 67.27,0.054883054691787315
+7.71 < numeric__CGPA <= 8.16,-0.035619416090859245
+categorical__Gender_Other <= 0.00,0.03526654228649802
+numeric__Avg_Session_Min <= 55.51,-0.025554437842752024
+categorical__Engagement_Level_Low <= 0.00,-0.02313701734900894
+categorical__Income_Level_Low > 0.00,0.018031977674175886
+0.00 < categorical__Gender_Female <= 1.00,0.017126341581602825

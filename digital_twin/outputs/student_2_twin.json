@@ -1,0 +1,45 @@
+{
+    "student_id": "2",
+    "student_profile": {
+        "semester": 4,
+        "program": "AIML",
+        "attendance_pct": 76.75,
+        "current_sgpa": 8.57,
+        "cgpa": 8.51,
+        "dataset_split": "train"
+    },
+    "predictions": {
+        "academic_performance": {
+            "predicted_future_sgpa": 8.23190080998738,
+            "model": "RF + XGBoost Ensemble"
+        },
+        "placement": {
+            "placement_probability_raw": 0.6290065601999872,
+            "model": "RF + XGBoost Voting Regressor",
+            "note": "Raw prediction; verify target scale before displaying as percentage."
+        },
+        "backlog_risk": {
+            "predicted_class": "Low",
+            "class_probabilities": {
+                "High": 0.002095354163992153,
+                "Low": 0.9604675166841623,
+                "Medium": 0.03743714265602294
+            }
+        },
+        "high_risk": {
+            "predicted_class": "0",
+            "class_probabilities": {
+                "0": 0.9936590672113952,
+                "1": 0.006340941403338579
+            }
+        },
+        "behaviour": {
+            "engagement_level": "Medium",
+            "class_probabilities": {
+                "High": 0.015176947586988298,
+                "Low": 0.0002100505234916544,
+                "Medium": 0.9846130146151697
+            }
+        }
+    }
+}

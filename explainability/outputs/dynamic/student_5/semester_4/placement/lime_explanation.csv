@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Placement_Skill_Average > 0.72,0.18818935808330517
+-0.65 < num__Internship <= 1.55,0.10883238534210815
+num__Projects_Count > 0.43,0.05425276590659449
+num__Certifications_Count > 0.80,0.04044125619782597
+num__DSA_Score > 0.60,-0.039746769207092844
+num__Coding_Score > 0.93,0.029973912876645924
+num__Technical_Skill_Average > 0.78,0.021995808568252326
+num__Aptitude_Score > 0.53,0.018192252115994054
+num__Placement_Prep_Hours > 0.77,0.016598144641534834
+-0.10 < num__GitHub_Activity <= 0.68,0.013583192773014225

@@ -1,0 +1,45 @@
+{
+    "student_id": "5",
+    "student_profile": {
+        "semester": 4,
+        "program": "AI & DS",
+        "attendance_pct": 91.61,
+        "current_sgpa": 8.55,
+        "cgpa": 7.99,
+        "dataset_split": "train"
+    },
+    "predictions": {
+        "academic_performance": {
+            "predicted_future_sgpa": 8.470074803670258,
+            "model": "RF + XGBoost Ensemble"
+        },
+        "placement": {
+            "placement_probability_raw": 0.7692039969342721,
+            "model": "RF + XGBoost Voting Regressor",
+            "note": "Raw prediction; verify target scale before displaying as percentage."
+        },
+        "backlog_risk": {
+            "predicted_class": "Low",
+            "class_probabilities": {
+                "High": 0.029119861790607243,
+                "Low": 0.752771557735892,
+                "Medium": 0.21810858466445254
+            }
+        },
+        "high_risk": {
+            "predicted_class": "0",
+            "class_probabilities": {
+                "0": 0.9679242377536268,
+                "1": 0.0320757766818731
+            }
+        },
+        "behaviour": {
+            "engagement_level": "Medium",
+            "class_probabilities": {
+                "High": 0.3342813839883343,
+                "Low": 0.00016547685663681477,
+                "Medium": 0.6655531237154468
+            }
+        }
+    }
+}

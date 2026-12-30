@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__Internship <= -0.65,-0.11251554141300375
+num__Projects_Count <= -0.97,-0.0637911020958985
+0.06 < num__Placement_Skill_Average <= 0.72,0.05180206615435903
+num__Certifications_Count <= -1.16,-0.04647506849677455
+cat__Gender_Other <= 0.00,-0.04611184522254346
+num__GitHub_Activity <= -0.71,-0.015503329753037663
+cat__Backlog_Risk_High <= 0.00,0.014373828914253636
+num__Failed_Subjects <= -0.16,0.013770095423645145
+-0.88 < num__DSA_Score <= -0.12,0.01372939887336047
+-0.76 < num__Assessment_Score <= -0.04,-0.012969914992064293

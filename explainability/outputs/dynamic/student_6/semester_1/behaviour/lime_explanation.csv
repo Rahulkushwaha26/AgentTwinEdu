@@ -1,0 +1,11 @@
+Feature,LIME_Contribution
+num__LMS_Logins <= -0.92,0.057231098416805175
+num__Attendance_Pct <= -0.62,0.04834921330973766
+-0.84 < num__Avg_Session_Min <= -0.29,0.042025887120922756
+-0.65 < num__Quiz_Attempts <= -0.11,0.025925076400313694
+-0.69 < num__Assignment_Submission_Pct <= -0.18,0.02139303642042083
+-0.93 < num__Resource_Views <= -0.17,0.015512469315059644
+num__Internship <= -0.65,0.012228295451144693
+-0.84 < num__Aptitude_Score <= 0.05,0.010363043896088142
+num__Failed_Subjects <= -0.16,-0.010083357019407532
+num__Credits > 0.48,0.009450688908615279

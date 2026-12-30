@@ -1,0 +1,16 @@
+Feature,LIME_Contribution
+-0.65 < num__Internship <= 1.55,0.10198651528225654
+num__Projects_Count <= -0.97,-0.06046469031129848
+num__Certifications_Count <= -0.18,-0.053784459572949
+0.01 < num__Placement_Skill_Average <= 0.72,0.03673382488552881
+num__High_Risk_Flag <= -0.33,0.026914040095242814
+cat__Gender_Other <= 0.00,0.020568188598944676
+cat__Backlog_Risk_High <= 0.00,0.008826449998190359
+0.06 < num__CGPA <= 0.70,0.008043801793795269
+0.01 < num__DSA_Score <= 0.70,-0.007900903392107788
+0.06 < num__Academic_Average <= 0.71,0.007648256770636512
+-0.01 < num__GitHub_Activity <= 0.68,0.00761336540151564
+0.03 < num__Coding_Score <= 0.71,0.007492980937921241
+-0.80 < num__Previous_Backlogs <= -0.10,-0.007460950249384081
+0.03 < num__Learning_Activity <= 0.73,0.0069906200748677825
+-0.66 < num__Assessment_Score <= 0.02,0.006257779521963148
